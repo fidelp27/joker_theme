@@ -2,7 +2,7 @@
   "name": "joker-neon-theme",
   "displayName": "Joker Neon Theme",
   "description": "A dark VS Code theme featuring vibrant neon purple, green, pink, and cyan syntax highlighting with a chaotic, eye-catching aesthetic",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "fidelp27",
   "engines": {
     "vscode": "^1.60.0"
