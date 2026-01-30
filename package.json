@@ -1,0 +1,45 @@
+{
+  "name": "joker-neon-theme",
+  "displayName": "Joker Neon Theme",
+  "description": "A dark theme with neon colors inspired by the Joker from Batman movies - featuring vibrant purple, green, pink, and cyan syntax highlighting",
+  "version": "1.0.0",
+  "publisher": "",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "neon",
+    "joker",
+    "batman",
+    "purple",
+    "green",
+    "cyberpunk",
+    "vibrant"
+  ],
+  "galleryBanner": {
+    "color": "#0a0514",
+    "theme": "dark"
+  },
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fidelp27/joker_theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fidelp27/joker_theme.git/issues"
+  },
+  "license": "MIT",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Joker Neon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/joker-neon-color-theme.json"
+      }
+    ]
+  }
+}

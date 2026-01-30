@@ -1,0 +1,40 @@
+{
+    "workbench.colorTheme": "Joker Neon",
+    "workbench.colorCustomizations": {
+        "[*]": {
+            "editor.background": "#0a0514",
+            "editor.foreground": "#e8e4f0",
+            "activityBar.background": "#150a1f",
+            "activityBar.foreground": "#bf00ff",
+            "activityBarBadge.background": "#00ff41",
+            "sideBar.background": "#110819",
+            "sideBar.foreground": "#c9b8e0",
+            "sideBarTitle.foreground": "#bf00ff",
+            "statusBar.background": "#0d0616",
+            "statusBar.foreground": "#bf00ff",
+            "tab.activeBackground": "#1a0f24",
+            "tab.activeForeground": "#00ff41",
+            "tab.inactiveBackground": "#0d0616",
+            "editorLineNumber.foreground": "#4a2961",
+            "editorLineNumber.activeForeground": "#bf00ff",
+            "editorCursor.foreground": "#00ff41",
+            "editor.selectionBackground": "#3d105877",
+            "terminal.ansiGreen": "#00ff41",
+            "terminal.ansiMagenta": "#bf00ff",
+            "terminal.ansiRed": "#ff1e8c",
+            "terminal.ansiCyan": "#00ffff",
+            "terminal.ansiYellow": "#ffed4e"
+        }
+    },
+    "editor.tokenColorCustomizations": {
+        "[*]": {
+            "comments": "#6b4d7a",
+            "strings": "#00ff41",
+            "numbers": "#ff1e8c",
+            "keywords": "#bf00ff",
+            "functions": "#00ffff",
+            "types": "#ffed4e",
+            "variables": "#e8e4f0"
+        }
+    }
+}

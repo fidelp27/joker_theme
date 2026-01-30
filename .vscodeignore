@@ -1,0 +1,12 @@
+.vscode/**
+.vscode-test/**
+.gitignore
+.git/**
+node_modules/**
+*.vsix
+sample-code.js
+sample-code.py
+joker-neon-settings.json
+PUBLISHING.md
+.DS_Store
+*.log
