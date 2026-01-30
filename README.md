@@ -2,7 +2,7 @@
 
 A dark VS Code theme inspired by the Joker from Batman movies, featuring vibrant neon colors and a chaotic, eye-catching aesthetic.
 
-![Theme Preview](preview.png)
+![Theme Preview](https://raw.githubusercontent.com/fidelp27/joker_theme/master/preview.png)
 
 ## 🎨 Color Palette
 

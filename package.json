@@ -29,6 +29,12 @@
     "type": "git",
     "url": "https://github.com/fidelp27/joker-neon-theme"
   },
+  "assets": [
+    {
+      "path": "preview.png",
+      "target": "preview.png"
+    }
+  ],
   "license": "MIT",
   "contributes": {
     "themes": [
